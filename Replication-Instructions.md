@@ -6,7 +6,7 @@ Clone this repository using the command `git clone https://github.com/LASER-UMAS
 * This repository requires **>13GB** space so make sure you have enough space before cloning this repository
 * The scripts are written using **R version 3.4.4** so make sure you have R installed along with the [required R packages](https://github.com/LASER-UMASS/JavaRepair-replication-package/wiki/R-packages) before running the following commands.
 
-The following commands assume that is repository is cloned in your **$HOME** directory. Update the paths in the commands depening on where you clone this repository (if needed). 
+The following commands assume that this repository is cloned in your **$HOME** directory. Update the paths in the commands depening on where you clone this repository (if needed). 
 
 ### RQ1 (_Do G&V techniques produce patches for real-world defects?_) 
 1. `cd ~/JavaRepair-replication-package/src/statistical-tests-execution/RQ1/`
