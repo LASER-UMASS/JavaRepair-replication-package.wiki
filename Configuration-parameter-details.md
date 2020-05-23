@@ -10,7 +10,7 @@ Following list details, the configuration parameters used while executing the Ja
 1. _regenPaths_ = false (default) 
 1. _posCoverageFile_ = coverage.path.pos (default) 
 1. _continue_ = false (default) 
-1. **_edits_** = append;replace;delete (for GenProg and TRPAutoRepair) and FUNREP;PARREP;PARADD;PARREM;EXPREP;EXPADD;EXPREM;NULLCHECK;OBJINIT;RANGECHECK;SIZECHECK;CASTCHECK (for PAR) 
+1. **_edits_** = append;replace;delete (for GenProg and TrpAutoRepair) and FUNREP;PARREP;PARADD;PARREM;EXPREP;EXPADD;EXPREM;NULLCHECK;OBJINIT;RANGECHECK;SIZECHECK;CASTCHECK (for PAR) 
 1. negCoverageFile = coverage.path.neg (default)
 1. _workingDir_ = (default) 
 1. _clearTestCache_ = false (default) 
@@ -26,7 +26,7 @@ Following list details, the configuration parameters used while executing the Ja
 1. _**javaVM**_ = <path to Java7/Java8> (set using cmd line arguments to script runGenProgforBug.sh)
 1. **_seed_** = 1 (set using cmd line arguments to script runGenProgforBug.sh)
 1. **_negativePathWeight_** = 1.0 (for PAR and TrpAutoRepair based on their citation to ICSE 2012 for GenProg), (0.35 for GenProg based on new weights learnt for C implementation of GenProg in GECCO 2012) 
-1. _compileCommand_ = /mnt/nfs/work1/brun/mmotwani/defects4j/ExamplesCheckedOut_PAR_RQ4/chart5Buggy/runCompile.sh
+1. _compileCommand_ = <path to working dir of a defect>/runCompile.sh
 1. _fixStrategy_ = classScope (default)
 1. _allowCoverageFail_ = false (default)
 1. _targetClassName_ = <path to bugfiles.txt> (default)
